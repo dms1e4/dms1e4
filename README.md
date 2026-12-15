@@ -37,7 +37,7 @@ Developed as part of the Web Technologies course (A.Y. 2025/2026), with a focus 
 
 ### 🌍 Open Source Contributions & Localization
 
-- **[HomeCanvas](https://github.com/vwillcox/HomeCanvas-Widgets/pull/8)** - Pomodoro timer widget written in Dart.
+- **[Pomodoro widget](https://github.com/vwillcox/HomeCanvas-Widgets/pull/8)** - Pomodoro timer widget written in Dart for HomeCanvas.
 
 Also, I contribute to the Italian localization of open-source software and documentation.
 
