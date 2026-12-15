@@ -37,7 +37,9 @@ Developed as part of the Web Technologies course (A.Y. 2025/2026), with a focus 
 
 ### 🌍 Open Source Contributions & Localization
 
-I contribute to the Italian localization of open-source software and documentation.
+- **[HomeCanvas](https://github.com/vwillcox/HomeCanvas-Widgets/pull/8)** - Pomodoro timer widget written in Dart.
+
+Also, I contribute to the Italian localization of open-source software and documentation.
 
 - **[Jellyfin](https://translate.jellyfin.org/user/dms1e4/)** — UI translation.
 - **[RomM](https://github.com/rommapp/romm/pull/5006)** — UI translation (PR #5006).
