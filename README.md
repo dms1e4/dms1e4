@@ -44,6 +44,9 @@ Also, I contribute to the Italian localization of open-source software and docum
 - **[Jellyfin](https://translate.jellyfin.org/user/dms1e4/)** — UI translation.
 - **[RomM](https://github.com/rommapp/romm/pull/5006)** — UI translation (PR #5006).
 
++ More on my Weblate profile
+- **[Weblate](https://hosted.weblate.org/user/dms1e4/)**
+
 ---
 
 ### 🛠️ Technologies & Tools
