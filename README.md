@@ -1,55 +1,29 @@
-## Hi there 👋 I'm Simone!
+<p align="center">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Simone (@dms1e4), Computer Science student in the three-year bachelor's degree at the University of Salerno (UNISA): a study-to-ship ledger with CarPool (live beta), BrickCaveau, HomeCanvas Pomodoro, and Italian translations for Jellyfin and RomM.">
+</p>
 
-🎓 **Computer Science Student @ University of Salerno (UNISA)**  
-💻 Interested in **Full-Stack Development, Software Engineering & Database Design**  
-🐧 **Homelab & Self-Hosting Enthusiast** | Open Source Contributor
+## Hi, I'm Simone 👋
 
----
+I'm a **Computer Science student** in the **three-year bachelor's degree** at the **University of Salerno (UNISA)**, based in Napoli. This is my GitHub profile: I like turning coursework into working software — full-stack web apps, software engineering and database design — alongside open-source contributions and self-hosting in my homelab.
 
-### 🚀 Featured Projects
+## Featured Projects
 
-#### 🚗 [CarPool](https://github.com/dms1e4/CarPool)
+### [CarPool](https://github.com/dms1e4/CarPool) · [Live demo (beta)](https://car-pool-xi.vercel.app)
 
-A full-stack carpooling platform designed for verified members of universities and companies. It allows users to share recurring commutes and trips to events, with features such as ride requests, bookings, driver approval, messaging and mutual ratings.
+A full-stack carpooling platform for verified members of universities and companies. Users share recurring commutes and trips to events, with ride requests, bookings, driver approval, messaging and mutual ratings.
 
-Developed as part of **Team C03** at the University of Salerno, for the Software Engineering course (A.Y. 2026/2027).
+Built with **React + Fluent UI**, **Node.js / Express REST APIs** and **PostgreSQL**, plus **Brevo** email integration through the Adapter pattern. The project includes database migrations, automated tests, CI and technical documentation. Developed as part of **Team C03** at the University of Salerno for the Software Engineering course (A.Y. 2026/2027).
 
-- **Frontend:** React, Fluent UI
-- **Backend:** Node.js, Express, REST APIs
-- **Database:** PostgreSQL
-- **Email integration:** Brevo, through the Adapter pattern
-- **Engineering:** Database migrations, automated testing, CI and technical documentation
+### [BrickCaveau](https://github.com/dms1e4/BrickCaveau)
 
-🔗 [Live Demo (Beta)](https://car-pool-xi.vercel.app)
+An e-commerce platform for discontinued LEGO sets, designed primarily for collectors. Built with **Java (Servlets, JSP, JSTL)**, **MySQL** and **Apache Tomcat**, with a focus on database design, data modeling and object-oriented programming. Developed for the Web Technologies course (A.Y. 2025/2026).
 
-#### 🧱 [BrickCaveau](https://github.com/dms1e4/BrickCaveau)
+## Open Source & Localization
 
-An e-commerce platform dedicated to discontinued LEGO sets, designed primarily for collectors.
+- **[HomeCanvas Pomodoro widget](https://github.com/vwillcox/HomeCanvas-Widgets/pull/8)** — a Pomodoro timer widget written in Dart for HomeCanvas ([source](https://github.com/dms1e4/homecanvas-pomodoro)).
+- **Italian localization** — UI translations for [Jellyfin](https://translate.jellyfin.org/user/dms1e4/) and [RomM](https://github.com/rommapp/romm/pull/5006) (PR #5006). More on my [Weblate profile](https://hosted.weblate.org/user/dms1e4/).
 
-Developed as part of the Web Technologies course (A.Y. 2025/2026), with a focus on database design, data modeling and object-oriented programming.
-
-- **Backend:** Java, Servlets, JSP, JSTL
-- **Frontend:** HTML, CSS, JavaScript
-- **Database:** MySQL
-- **Server:** Apache Tomcat
-
----
-
-### 🌍 Open Source Contributions & Localization
-
-- **[Pomodoro widget](https://github.com/vwillcox/HomeCanvas-Widgets/pull/8)** - Pomodoro timer widget written in Dart for HomeCanvas.
-
-Also, I contribute to the Italian localization of open-source software and documentation.
-
-- **[Jellyfin](https://translate.jellyfin.org/user/dms1e4/)** — UI translation.
-- **[RomM](https://github.com/rommapp/romm/pull/5006)** — UI translation (PR #5006).
-
-More on my Weblate profile
-- **[Weblate](https://hosted.weblate.org/user/dms1e4/)**
-
----
-
-### 🛠️ Technologies & Tools
+## Technologies & Tools
 
 **Languages**
 
@@ -76,9 +50,7 @@ More on my Weblate profile
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
 ![ZimaOS](https://img.shields.io/badge/ZimaOS-2C2D3C?style=flat-square)
 
----
-
-### 📫 Let's Connect
+## Let's Connect
 
 - **Email:** [simone.esposito4@proton.me](mailto:simone.esposito4@proton.me)
 - **LinkedIn:** [linkedin.com/in/simone-esposito-426b062b1](https://www.linkedin.com/in/simone-esposito-426b062b1)

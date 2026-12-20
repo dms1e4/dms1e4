@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Simone (@dms1e4) — Computer Science student, GitHub profile</title>
+  <desc id="hero-desc">GitHub profile of Simone (@dms1e4), Computer Science student in the three-year bachelor's degree at the University of Salerno (UNISA). A study-to-ship ledger connects coursework and open-source work to real projects: CarPool (live beta, A.Y. 2026/27 Software Engineering), BrickCaveau (A.Y. 2025/26 Web Technologies), and HomeCanvas Pomodoro, a Dart widget with Italian translations for Jellyfin and RomM.</desc>
+
+  <!-- Background -->
+  <rect width="1200" height="420" rx="26" fill="#0B1220"/>
+
+  <!-- Identity block -->
+  <g id="identity" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="64" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="500" letter-spacing="2.4" fill="#5EEAD4">GITHUB PROFILE · @dms1e4</text>
+    <text x="64" y="178" font-size="94" font-weight="800" fill="#F4F1EA">Simone</text>
+    <text x="64" y="224" font-size="28" font-weight="700" fill="#F4F1EA">Computer Science student</text>
+    <text x="64" y="256" font-size="21.5" font-weight="500" fill="#A9B6CC">3-year bachelor's degree · University of Salerno (UNISA)</text>
+    <rect x="64" y="282" width="44" height="3" rx="1.5" fill="#5EEAD4"/>
+    <text x="64" y="318" font-size="21" font-weight="400" fill="#CBD5E1">I build full-stack web apps, contribute to open source,</text>
+    <text x="64" y="347" font-size="21" font-weight="400" fill="#CBD5E1">and self-host services at home.</text>
+  </g>
+
+  <!-- Study to ship ledger -->
+  <g id="study-to-ship">
+    <rect x="676" y="36" width="460" height="348" rx="20" fill="#111B30" stroke="#22304D" stroke-width="1.5"/>
+
+    <!-- Ledger header -->
+    <g id="ledger-header">
+      <text x="700" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="600" letter-spacing="2" fill="#F5B74A">STUDY</text>
+      <path d="M776 64 h22 m-7 -5 l7 5 l-7 5" fill="none" stroke="#93A3BC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="808" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="600" letter-spacing="2" fill="#5EEAD4">SHIP</text>
+    </g>
+    <line x1="700" y1="84" x2="1112" y2="84" stroke="#22304D" stroke-width="1.5"/>
+
+    <!-- Entry 1: CarPool -->
+    <g id="entry-carpool" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+      <text x="700" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="500" letter-spacing="0.6" fill="#F5B74A">A.Y. 2026/27 · SOFTWARE ENGINEERING</text>
+      <text x="700" y="136" font-size="25" font-weight="700" fill="#F4F1EA">CarPool</text>
+      <g id="live-badge">
+        <rect x="809" y="113" width="132" height="28" rx="14" fill="#5EEAD4" fill-opacity="0.12" stroke="#5EEAD4" stroke-opacity="0.55" stroke-width="1.2"/>
+        <circle cx="826" cy="127" r="3.5" fill="#5EEAD4"/>
+        <text x="838" y="132.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="600" letter-spacing="0.8" fill="#5EEAD4">LIVE BETA</text>
+      </g>
+      <text x="700" y="162" font-size="20" font-weight="400" fill="#93A3BC">React · Node.js · PostgreSQL · Team C03</text>
+    </g>
+    <line x1="700" y1="180" x2="1112" y2="180" stroke="#22304D" stroke-width="1.5"/>
+
+    <!-- Entry 2: BrickCaveau -->
+    <g id="entry-brickcaveau" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+      <text x="700" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="500" letter-spacing="0.6" fill="#F5B74A">A.Y. 2025/26 · WEB TECHNOLOGIES</text>
+      <text x="700" y="232" font-size="25" font-weight="700" fill="#F4F1EA">BrickCaveau</text>
+      <text x="700" y="258" font-size="20" font-weight="400" fill="#93A3BC">Java · JSP · MySQL · LEGO set e-commerce</text>
+    </g>
+    <line x1="700" y1="276" x2="1112" y2="276" stroke="#22304D" stroke-width="1.5"/>
+
+    <!-- Entry 3: Open source and localization -->
+    <g id="entry-open-source" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+      <text x="700" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="500" letter-spacing="0.6" fill="#5EEAD4">OPEN SOURCE · LOCALIZATION</text>
+      <text x="700" y="328" font-size="25" font-weight="700" fill="#F4F1EA">HomeCanvas Pomodoro</text>
+      <text x="700" y="354" font-size="20" font-weight="400" fill="#93A3BC">Dart widget · IT translations: Jellyfin, RomM</text>
+    </g>
+  </g>
+</svg>
